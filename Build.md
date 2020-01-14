@@ -1,6 +1,4 @@
-## Build
-
-Build a singularity image (.sif) from the definition file (.def) on your own machine:
+To build a singularity image (.sif) from the definition file (.def) on your own machine:
 
 ```sh
 cd src
