@@ -18,9 +18,10 @@ Change the arguments appropriately:
 - You can add may `--bind`s to bind more directories on the host to the container.
 - `--home directory_in_host`: Special bind command maps the directory to `~` inside the singularity image.
 
-To stop and unmount a single instance, or to stop and unmount all instances, use
-```
-singularity instance stop instance://tf2
-singularity instance stop -a
-```
+## Note
+
+- `--nv` flag binds native Nvidia libraries to the container and without this flag you will not be able to access the GPUs from inside the container.
+
+- If container is launched without `--contain` flag, `/tmp` folder will be linked to host's `/tmp` folder (where other users have read permissions) resulting in leaking user specific and sensitive information.
+
 For more details, see [singularity docs](https://sylabs.io/guides/3.0/user-guide/).
