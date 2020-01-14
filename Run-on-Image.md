@@ -19,3 +19,7 @@ singularity exec --bind /home/username/.jupyter/tmp:/run/user \
                  tf2_jupyter.sif \
                  jupyter notebook --notebook-dir=/jupyter --no-browser
 ```
+
+## Note
+
+- When starting services without instances (i.e, when working directly on the singularity image), remember to bind `--nv` and other directories via `--bind` every single time. Not applicable when running on launched instances.
