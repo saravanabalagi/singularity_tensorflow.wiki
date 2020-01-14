@@ -24,3 +24,7 @@ ssh -NfL localhost:8000:localhost:8888 remote-machine.ip.address
 #   [desired local port]          [remote port where server is running]
 ```
 Then run `localhost:8000` in a browser on your machine to view/edit the notebooks. This command forwards the port 8000 in your machine to the server's port 8888.
+
+## Note
+
+- `Jupyter` app will create a temporary folder at `~/.container/jupyter` (check `CONTAINER_RUNTIME_DIR` env variable in the definition file) or `~/.jupyter` in the host machine (not inside the container!) where notebook tokens and other ephemeral information will be stored. 
