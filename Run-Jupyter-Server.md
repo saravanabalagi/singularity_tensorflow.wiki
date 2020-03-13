@@ -5,14 +5,16 @@ singularity run --app jupyter instance://jupyter 0,1
 ```
 This jupyter server will use only GPUs 0 and 1. Change appropriately.
 
-#### Checking running Servers, Tokens and Server Logs
+#### Checking running Servers, Tokens and Live Server Logs
 ```
-singularity run --app jupyter_servers instance://jupyter
-singularity run --app jupyter_logs instance://jupyter
+singularity run --app jupyter_servers instance://jupyter         # To see running server and tokens
+singularity run --app jupyter_logs instance://jupyter            # To connect to terminal to see live logs and to stop
 ```
 `jupyter_logs` app will take you inside [tmux](https://github.com/tmux/tmux/wiki) (detached screen). 
-- To exit, use <kbd>Ctrl</kbd>+<kbd>B</kbd>, then <kbd>D</kbd>
 - To switch tabs, use <kbd>Ctrl</kbd>+<kbd>B</kbd>, then <kbd>N</kbd>
+- To exit keeping it running in background, use <kbd>Ctrl</kbd>+<kbd>B</kbd>, then <kbd>D</kbd>
+- To stop jupyter server use <kbd>Ctrl</kbd>+<kbd>C</kbd> as you would do normally in any terminal
+- If you're in singularity's prompt `Singularity jupyter.sif:~>` you can exit it by executing `exit` in the prompt
 
 #### Port Forwarding
 
